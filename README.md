@@ -162,5 +162,3 @@ The project successfully segmented customers into distinct groups based on spend
 ## Author
 
 Deputy Ahmed Raza
-
-B.Tech Student | Data Science & Machine Learning Enthusiast
